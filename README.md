@@ -7,6 +7,7 @@
 <br/>
 
 [![Featured by UptimeRobot](https://img.shields.io/badge/FEATURED_BY-UptimeRobot_Official_Blog-047857?style=for-the-badge&logo=uptimerobot&logoColor=3BD671&labelColor=0f172a)](https://uptimerobot.com/blog/community-spotlight-ambuj-kumar-tripathi/)
+[![Cited in IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-Cited_Ref._%237_(ICDCECE_2026)-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11646089/references#references)
 [![Uptime SLA 99.998%](https://badge.uptimerobot.com/sla/18a544b11fc4799a468704cc7acccedb.svg?theme=dark)](https://stats.uptimerobot.com/4tYmSQnuBE?utm_source=status_badge&utm_medium=referral)
 [![M8ven Verified](https://img.shields.io/badge/M8ven-Verified_MCP_Publisher_(89%2F100)-6366F1?style=for-the-badge&logo=shield&logoColor=white)](https://career-workspace-ambujsystems.vercel.app)
 [![GitHub Stars](https://img.shields.io/badge/GitHub-100+_Stars_&_29+_Forks-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambuj123-lab/agentic-rag-financial-parser)
@@ -17,7 +18,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambuj-tripathi-042b4a118/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F2027?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://ambuj-ai-portfolio.vercel.app)
 [![Docs](https://img.shields.io/badge/Engineering_Docs-2C5364?style=for-the-badge&logo=readthedocs&logoColor=38BDF8)](https://ambuj-rag-docs.netlify.app)
-[![Hugging Face](https://img.shields.io/badge/HuggingFace-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Ambuj123-lab)
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/invincibleambuj)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarambuj8@gmail.com)
 
 </div>
@@ -53,10 +54,11 @@ FastMCP tools, Agentic RAG, and fine-tuned LLMs. Deployed, documented, and battl
 | # | Technical Case Study / Publication | Platform | Focus Area | Impact & Validation |
 |:-:|---|:-:|:-:|:-:|
 | 1 | **High-Reliability Agentic RAG on 512MB RAM** | [UptimeRobot Official Spotlight](https://uptimerobot.com/blog/community-spotlight-ambuj-kumar-tripathi/) | Zero-Cost Infrastructure & Container Recovery | **Official Global Feature · 99.998% SLA** |
-| 2 | **11-Node Production Agentic RAG Playbook** | [Medium Publication](https://medium.com/@ambuj_tripathi/i-built-an-11-node-agentic-rag-system-that-handles-indias-most-complex-government-pdfs-here-s-cd37607b02ff) | LlamaParse VLM, Matryoshka MRL & FastMCP | **Published Engineering Breakdown** |
-| 3 | **Autonomous Financial Parser (Show HN)** | [Hacker News / GitHub](https://github.com/Ambuj123-lab/agentic-rag-financial-parser) | Production Multi-Agent Retrieval | **100+ Stars · 29+ Forks** |
-| 4 | **Evidence-Grounded Career Workspace** | [M8ven MCP Trust Index](https://career-workspace-ambujsystems.vercel.app) | JSON-RPC Tool Calling & Schema Security | **89/100 Security & Schema Audit** |
-| 5 | **Production RAG Constitution & Field Guide** | [Engineering Docs](https://ambuj-rag-docs.netlify.app) | 4-Layer OOM Shield, Parent-Child Sync | **Full Technical Dossier** |
+| 2 | **Indian Legal Llama GGUF (1B) — Cited & Benchmarked** | [IEEE Xplore (Ref. #7)](https://ieeexplore.ieee.org/document/11646089/references#references) · [DOI](https://doi.org/10.1109/ICDCECE68961.2026.11646089) | Fine-Tuned Indian Legal SLM (QLoRA / GGUF) | **ICDCECE 2026 · Table IV** |
+| 3 | **11-Node Production Agentic RAG Playbook** | [Medium Publication](https://medium.com/@ambuj_tripathi/i-built-an-11-node-agentic-rag-system-that-handles-indias-most-complex-government-pdfs-here-s-cd37607b02ff) | LlamaParse VLM, Matryoshka MRL & FastMCP | **Published Engineering Breakdown** |
+| 4 | **Autonomous Financial Parser (Show HN)** | [Hacker News / GitHub](https://github.com/Ambuj123-lab/agentic-rag-financial-parser) | Production Multi-Agent Retrieval | **100+ Stars · 29+ Forks** |
+| 5 | **Evidence-Grounded Career Workspace** | [M8ven MCP Trust Index](https://career-workspace-ambujsystems.vercel.app) | JSON-RPC Tool Calling & Schema Security | **89/100 Security & Schema Audit** |
+| 6 | **Production RAG Constitution & Field Guide** | [Engineering Docs](https://ambuj-rag-docs.netlify.app) | 4-Layer OOM Shield, Parent-Child Sync | **Full Technical Dossier** |
 
 <br/>
 
@@ -70,6 +72,14 @@ FastMCP tools, Agentic RAG, and fine-tuned LLMs. Deployed, documented, and battl
 > 🔗 **Read the full published case study:** [**UptimeRobot Blog — Community Spotlight: Ambuj Kumar Tripathi →**](https://uptimerobot.com/blog/community-spotlight-ambuj-kumar-tripathi/)
 > 
 > ✍️ **Check out the detailed engineering breakdown:** [**Medium — Building an 11-Node Production RAG System →**](https://medium.com/@ambuj_tripathi/i-built-an-11-node-agentic-rag-system-that-handles-indias-most-complex-government-pdfs-here-s-cd37607b02ff)
+
+### 🎓 Cited & Benchmarked in IEEE Xplore (ICDCECE 2026)
+> My open-source **1B Indian Legal Llama GGUF** model ([Hugging Face](https://huggingface.co/invincibleambuj/Ambuj-Tripathi-Indian-Legal-Llama-GGUF)) was **cited as Reference #7 and benchmarked in Table IV (*BhashaBench-Legal*)** of the IEEE conference paper *“Indian Legal Litigation Intelligence: A Hybrid QLoRA and LLM Framework for Indian Law”* — **2026 5th International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE)**, Ballari, India (03–04 Jul 2026; added to IEEE Xplore **14 Aug 2026**).
+>
+> *(Note: Independent external citation & benchmark of my open-weights model — not authored by me.)*
+>
+> 🔗 **IEEE Xplore (Ref. #7):** [**ieeexplore.ieee.org/document/11646089/references →**](https://ieeexplore.ieee.org/document/11646089/references#references)  
+> 📘 **DOI:** [**doi.org/10.1109/ICDCECE68961.2026.11646089 →**](https://doi.org/10.1109/ICDCECE68961.2026.11646089)
 
 ### 🛡️ Verified FastMCP Publisher & Open Source Reach
 > **M8ven MCP Trust Index:** Audited and verified publisher with **89/100 security & schema trust score** on the public MCP registry.
