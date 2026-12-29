@@ -11,6 +11,7 @@
 [![Uptime SLA 99.998%](https://badge.uptimerobot.com/sla/18a544b11fc4799a468704cc7acccedb.svg?theme=dark)](https://stats.uptimerobot.com/4tYmSQnuBE?utm_source=status_badge&utm_medium=referral)
 [![M8ven Verified](https://img.shields.io/badge/M8ven-Verified_MCP_Publisher_(89%2F100)-6366F1?style=for-the-badge&logo=shield&logoColor=white)](https://career-workspace-ambujsystems.vercel.app)
 [![GitHub Stars](https://img.shields.io/badge/GitHub-100+_Stars_&_29+_Forks-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ambuj123-lab/agentic-rag-financial-parser)
+[![Reddit 237K+ Views](https://img.shields.io/badge/Reddit-237K+_Overall_Views-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/LangChain/s/w6Nss38EEL)
 [![Medium Deep Dive](https://img.shields.io/badge/Medium-Architecture_Publication-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ambuj_tripathi/i-built-an-11-node-agentic-rag-system-that-handles-indias-most-complex-government-pdfs-here-s-cd37607b02ff)
 
 <br/>
@@ -83,8 +84,12 @@ FastMCP tools, Agentic RAG, and fine-tuned LLMs. Deployed, documented, and battl
 
 ### 🛡️ Verified FastMCP Publisher & Open Source Reach
 > **M8ven MCP Trust Index:** Audited and verified publisher with **89/100 security & schema trust score** on the public MCP registry.  
-> **Open-Source Community Reach:** **100+ GitHub Stars and 29+ forks** driven by Show HN community launch for the Agentic RAG platform.  
-> **Reddit Community Reach:** **237K+ overall views** across 26 posts (incl. [r/LangChain](https://www.reddit.com/r/LangChain/s/w6Nss38EEL) & AI developer communities).
+> **Open-Source Community Reach:** **100+ GitHub Stars and 29+ forks** driven by Show HN community launch for the Agentic RAG platform.
+
+### 🔥 Reddit Community Reach — 237K+ Overall Views
+> **237K+ overall views across 26 posts** on technical AI & RAG communities, including **r/LangChain** (top 5 posts: 55K, 46K, 20K, 20K, 19K views).
+>
+> 🔗 **Read featured post:** [**r/LangChain Discussion →**](https://www.reddit.com/r/LangChain/s/w6Nss38EEL)
 
 </div>
 
