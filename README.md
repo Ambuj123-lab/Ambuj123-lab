@@ -82,8 +82,9 @@ FastMCP tools, Agentic RAG, and fine-tuned LLMs. Deployed, documented, and battl
 > 📘 **DOI:** [**doi.org/10.1109/ICDCECE68961.2026.11646089 →**](https://doi.org/10.1109/ICDCECE68961.2026.11646089)
 
 ### 🛡️ Verified FastMCP Publisher & Open Source Reach
-> **M8ven MCP Trust Index:** Audited and verified publisher with **89/100 security & schema trust score** on the public MCP registry.
-> **Open-Source Community Reach:** **100+ GitHub Stars and 29+ forks** driven by Show HN community launch for the Agentic RAG platform.
+> **M8ven MCP Trust Index:** Audited and verified publisher with **89/100 security & schema trust score** on the public MCP registry.  
+> **Open-Source Community Reach:** **100+ GitHub Stars and 29+ forks** driven by Show HN community launch for the Agentic RAG platform.  
+> **Reddit Community Reach:** **237K+ overall views** across 26 posts (incl. [r/LangChain](https://www.reddit.com/r/LangChain/s/w6Nss38EEL) & AI developer communities).
 
 </div>
 
